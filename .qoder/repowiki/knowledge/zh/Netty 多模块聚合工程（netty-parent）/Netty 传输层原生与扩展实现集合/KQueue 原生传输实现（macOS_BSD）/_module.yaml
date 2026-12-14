@@ -1,0 +1,12 @@
+schema_version: 1
+module_path: platform_transports/kqueue_transport
+title: KQueue 原生传输实现（macOS/BSD）
+scope:
+    - transport-native-kqueue/
+    - transport-classes-kqueue/
+source_files: []
+depends_on: []
+related_to:
+    - path: platform_transports/epoll_transport
+    - path: platform_transports/io_uring_transport
+    - path: platform_transports/unix_common

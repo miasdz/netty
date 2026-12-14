@@ -1,0 +1,20 @@
+schema_version: 1
+module_path: test_suites
+title: Netty 测试套件与多环境集成验证
+scope:
+    - testsuite/
+    - testsuite-common/
+    - testsuite-autobahn/
+    - testsuite-http2/
+    - testsuite-jpms/
+    - testsuite-karaf/
+    - testsuite-native/
+    - testsuite-native-image/
+    - testsuite-native-image-client/
+    - testsuite-native-image-client-runtime-init/
+    - testsuite-osgi/
+    - testsuite-shading/
+source_files: []
+depends_on: []
+related_to:
+    - path: protocol_codecs/http2_http3_quic

@@ -1,0 +1,12 @@
+schema_version: 1
+module_path: platform_transports/epoll_transport
+title: Linux epoll 原生传输实现
+scope:
+    - transport-native-epoll/
+    - transport-classes-epoll/
+source_files: []
+depends_on: []
+related_to:
+    - path: platform_transports/io_uring_transport
+    - path: platform_transports/kqueue_transport
+    - path: platform_transports/unix_common

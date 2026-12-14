@@ -1,0 +1,9 @@
+schema_version: 1
+module_path: protocol_codecs/compression
+title: Netty 压缩编解码器集合
+scope:
+    - codec-compression/
+source_files: []
+depends_on: []
+related_to:
+    - path: protocol_codecs/base_and_serialization

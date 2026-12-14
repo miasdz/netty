@@ -1,0 +1,11 @@
+schema_version: 1
+module_path: examples
+title: Netty 示例程序集合
+scope:
+    - example/
+source_files: []
+depends_on: []
+related_to:
+    - path: build_and_dev_tools
+    - path: protocol_codecs/application_protocols
+    - path: protocol_codecs/http_stack

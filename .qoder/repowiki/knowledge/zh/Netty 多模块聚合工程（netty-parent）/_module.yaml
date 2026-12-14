@@ -1,0 +1,18 @@
+schema_version: 1
+module_path: ""
+title: Netty 多模块聚合工程（netty-parent）
+scope:
+    - README.md
+    - LICENSE.txt
+    - CONTRIBUTING.md
+    - .gitignore
+    - .editorconfig
+    - pom.xml
+    - mvnw.cmd
+    - .gitattributes
+    - AGENTS.md
+    - NOTICE.txt
+    - mvnw
+source_files: []
+depends_on: []
+related_to: []

@@ -1,0 +1,10 @@
+schema_version: 1
+module_path: native_quic_stack
+title: Netty QUIC 原生编解码与 FFM Stub
+scope:
+    - codec-native-quic/
+    - ffm-stub/
+source_files: []
+depends_on: []
+related_to:
+    - path: protocol_codecs/http2_http3_quic

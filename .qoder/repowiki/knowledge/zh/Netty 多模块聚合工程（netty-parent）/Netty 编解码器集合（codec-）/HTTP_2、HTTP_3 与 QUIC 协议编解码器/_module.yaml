@@ -1,0 +1,13 @@
+schema_version: 1
+module_path: protocol_codecs/http2_http3_quic
+title: HTTP/2、HTTP/3 与 QUIC 协议编解码器
+scope:
+    - codec-http2/
+    - codec-http3/
+    - codec-classes-quic/
+source_files: []
+depends_on: []
+related_to:
+    - path: native_quic_stack
+    - path: protocol_codecs/http_stack
+    - path: test_suites

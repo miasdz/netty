@@ -1,0 +1,10 @@
+schema_version: 1
+module_path: platform_transports/unix_common
+title: Unix 原生传输公共库 (netty-transport-native-unix-common)
+scope:
+    - transport-native-unix-common/
+source_files: []
+depends_on: []
+related_to:
+    - path: platform_transports/epoll_transport
+    - path: platform_transports/kqueue_transport

@@ -1,0 +1,8 @@
+schema_version: 1
+module_path: platform_transports/sctp_transport
+title: Netty SCTP 传输层实现
+scope:
+    - transport-sctp/
+source_files: []
+depends_on: []
+related_to: []

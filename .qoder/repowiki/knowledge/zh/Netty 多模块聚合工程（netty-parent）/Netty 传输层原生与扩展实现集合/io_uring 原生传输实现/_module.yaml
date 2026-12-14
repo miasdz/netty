@@ -1,0 +1,11 @@
+schema_version: 1
+module_path: platform_transports/io_uring_transport
+title: io_uring 原生传输实现
+scope:
+    - transport-native-io_uring/
+    - transport-classes-io_uring/
+source_files: []
+depends_on: []
+related_to:
+    - path: platform_transports/epoll_transport
+    - path: platform_transports/kqueue_transport

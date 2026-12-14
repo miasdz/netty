@@ -1,0 +1,9 @@
+schema_version: 1
+module_path: microbenchmarks
+title: Netty JMH 微基准测试套件
+scope:
+    - microbench/
+source_files: []
+depends_on: []
+related_to:
+    - path: core_runtime/buffer

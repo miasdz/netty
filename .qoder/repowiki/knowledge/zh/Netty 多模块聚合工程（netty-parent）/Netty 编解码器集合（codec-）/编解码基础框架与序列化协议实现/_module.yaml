@@ -1,0 +1,11 @@
+schema_version: 1
+module_path: protocol_codecs/base_and_serialization
+title: 编解码基础框架与序列化协议实现
+scope:
+    - codec-base/
+    - codec-marshalling/
+    - codec-protobuf/
+source_files: []
+depends_on: []
+related_to:
+    - path: protocol_codecs/compression

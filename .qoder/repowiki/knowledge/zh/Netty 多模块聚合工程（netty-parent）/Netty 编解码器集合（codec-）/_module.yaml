@@ -1,0 +1,24 @@
+schema_version: 1
+module_path: protocol_codecs
+title: Netty 编解码器集合（codec-*）
+scope:
+    - codec-base/
+    - codec-compression/
+    - codec-http/
+    - codec-http2/
+    - codec-http3/
+    - codec-dns/
+    - codec-memcache/
+    - codec-mqtt/
+    - codec-marshalling/
+    - codec-protobuf/
+    - codec-redis/
+    - codec-smtp/
+    - codec-socks/
+    - codec-stomp/
+    - codec-xml/
+    - codec-haproxy/
+    - codec-classes-quic/
+source_files: []
+depends_on: []
+related_to: []

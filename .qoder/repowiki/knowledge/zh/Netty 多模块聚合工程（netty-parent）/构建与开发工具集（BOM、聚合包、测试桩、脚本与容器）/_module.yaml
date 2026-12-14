@@ -1,0 +1,28 @@
+schema_version: 1
+module_path: build_and_dev_tools
+title: 构建与开发工具集（BOM、聚合包、测试桩、脚本与容器）
+scope:
+    - bom/
+    - all/
+    - dev-tools/
+    - scripts/
+    - docker/
+    - .github/
+    - .devcontainer/
+    - .codegraph/
+    - .claude/
+    - license/
+    - jfr-stub/
+    - varhandle-stub/
+    - pkitesting/
+    - fix-jdt-access-restriction.sh
+    - read-build.sh
+    - run-example.sh
+    - nohttp-checkstyle.xml
+    - nohttp-checkstyle-suppressions.xml
+    - .fbprefs
+    - Brewfile
+source_files: []
+depends_on: []
+related_to:
+    - path: examples

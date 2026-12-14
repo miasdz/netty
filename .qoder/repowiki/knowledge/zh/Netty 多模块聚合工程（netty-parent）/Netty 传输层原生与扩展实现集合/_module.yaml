@@ -1,0 +1,17 @@
+schema_version: 1
+module_path: platform_transports
+title: Netty 传输层原生与扩展实现集合
+scope:
+    - transport-native-unix-common/
+    - transport-native-epoll/
+    - transport-native-kqueue/
+    - transport-native-io_uring/
+    - transport-classes-epoll/
+    - transport-classes-kqueue/
+    - transport-classes-io_uring/
+    - transport-rxtx/
+    - transport-sctp/
+    - transport-udt/
+source_files: []
+depends_on: []
+related_to: []

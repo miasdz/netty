@@ -1,0 +1,18 @@
+schema_version: 1
+module_path: protocol_codecs/application_protocols
+title: 应用层协议编解码器集合
+scope:
+    - codec-dns/
+    - codec-memcache/
+    - codec-mqtt/
+    - codec-redis/
+    - codec-smtp/
+    - codec-socks/
+    - codec-stomp/
+    - codec-xml/
+    - codec-haproxy/
+source_files: []
+depends_on: []
+related_to:
+    - path: examples
+    - path: resolvers

@@ -1,0 +1,8 @@
+schema_version: 1
+module_path: platform_transports/rxtx_transport
+title: RXTX 串口传输通道（OIO）
+scope:
+    - transport-rxtx/
+source_files: []
+depends_on: []
+related_to: []

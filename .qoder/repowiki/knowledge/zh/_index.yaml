@@ -1,0 +1,381 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: zh-CN
+branch: "4.2"
+nodes_managed: true
+exported_at: "2026-12-14T05:07:33Z"
+modules:
+    "":
+        dir_name: Netty 多模块聚合工程（netty-parent）
+        title: Netty 多模块聚合工程（netty-parent）
+        scope:
+            - README.md
+            - LICENSE.txt
+            - CONTRIBUTING.md
+            - .gitignore
+            - .editorconfig
+            - pom.xml
+            - mvnw.cmd
+            - .gitattributes
+            - AGENTS.md
+            - NOTICE.txt
+            - mvnw
+        source_files: []
+        children:
+            - build_and_dev_tools
+            - core_runtime
+            - examples
+            - microbenchmarks
+            - native_quic_stack
+            - platform_transports
+            - protocol_codecs
+            - resolvers
+            - test_suites
+        depends_on: []
+        related_to: []
+    build_and_dev_tools:
+        dir_name: 构建与开发工具集（BOM、聚合包、测试桩、脚本与容器）
+        title: 构建与开发工具集（BOM、聚合包、测试桩、脚本与容器）
+        scope:
+            - bom/
+            - all/
+            - dev-tools/
+            - scripts/
+            - docker/
+            - .github/
+            - .devcontainer/
+            - .codegraph/
+            - .claude/
+            - license/
+            - jfr-stub/
+            - varhandle-stub/
+            - pkitesting/
+            - fix-jdt-access-restriction.sh
+            - read-build.sh
+            - run-example.sh
+            - nohttp-checkstyle.xml
+            - nohttp-checkstyle-suppressions.xml
+            - .fbprefs
+            - Brewfile
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: examples
+    core_runtime:
+        dir_name: Netty 核心运行时层（common_buffer_handler_transport）
+        title: Netty 核心运行时层（common/buffer/handler/transport）
+        scope:
+            - common/
+            - buffer/
+            - handler/
+            - transport/
+        source_files: []
+        children:
+            - core_runtime/buffer
+            - core_runtime/common
+            - core_runtime/handler
+            - core_runtime/transport
+        depends_on: []
+        related_to: []
+    core_runtime/buffer:
+        dir_name: Netty ByteBuf 缓冲区与内存分配器
+        title: Netty ByteBuf 缓冲区与内存分配器
+        scope:
+            - buffer/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: microbenchmarks
+    core_runtime/common:
+        dir_name: Netty Common 基础运行时库
+        title: Netty Common 基础运行时库
+        scope:
+            - common/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    core_runtime/handler:
+        dir_name: Netty Handler 扩展处理器集合
+        title: Netty Handler 扩展处理器集合
+        scope:
+            - handler/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    core_runtime/transport:
+        dir_name: Netty Transport 核心传输层
+        title: Netty Transport 核心传输层
+        scope:
+            - transport/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    examples:
+        dir_name: Netty 示例程序集合
+        title: Netty 示例程序集合
+        scope:
+            - example/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: build_and_dev_tools
+            - path: protocol_codecs/application_protocols
+            - path: protocol_codecs/http_stack
+    microbenchmarks:
+        dir_name: Netty JMH 微基准测试套件
+        title: Netty JMH 微基准测试套件
+        scope:
+            - microbench/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: core_runtime/buffer
+    native_quic_stack:
+        dir_name: Netty QUIC 原生编解码与 FFM Stub
+        title: Netty QUIC 原生编解码与 FFM Stub
+        scope:
+            - codec-native-quic/
+            - ffm-stub/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: protocol_codecs/http2_http3_quic
+    platform_transports:
+        dir_name: Netty 传输层原生与扩展实现集合
+        title: Netty 传输层原生与扩展实现集合
+        scope:
+            - transport-native-unix-common/
+            - transport-native-epoll/
+            - transport-native-kqueue/
+            - transport-native-io_uring/
+            - transport-classes-epoll/
+            - transport-classes-kqueue/
+            - transport-classes-io_uring/
+            - transport-rxtx/
+            - transport-sctp/
+            - transport-udt/
+        source_files: []
+        children:
+            - platform_transports/epoll_transport
+            - platform_transports/io_uring_transport
+            - platform_transports/kqueue_transport
+            - platform_transports/rxtx_transport
+            - platform_transports/sctp_transport
+            - platform_transports/udt_transport
+            - platform_transports/unix_common
+        depends_on: []
+        related_to: []
+    platform_transports/epoll_transport:
+        dir_name: Linux epoll 原生传输实现
+        title: Linux epoll 原生传输实现
+        scope:
+            - transport-native-epoll/
+            - transport-classes-epoll/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: platform_transports/io_uring_transport
+            - path: platform_transports/kqueue_transport
+            - path: platform_transports/unix_common
+    platform_transports/io_uring_transport:
+        dir_name: io_uring 原生传输实现
+        title: io_uring 原生传输实现
+        scope:
+            - transport-native-io_uring/
+            - transport-classes-io_uring/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: platform_transports/epoll_transport
+            - path: platform_transports/kqueue_transport
+    platform_transports/kqueue_transport:
+        dir_name: KQueue 原生传输实现（macOS_BSD）
+        title: KQueue 原生传输实现（macOS/BSD）
+        scope:
+            - transport-native-kqueue/
+            - transport-classes-kqueue/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: platform_transports/epoll_transport
+            - path: platform_transports/io_uring_transport
+            - path: platform_transports/unix_common
+    platform_transports/rxtx_transport:
+        dir_name: RXTX 串口传输通道（OIO）
+        title: RXTX 串口传输通道（OIO）
+        scope:
+            - transport-rxtx/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    platform_transports/sctp_transport:
+        dir_name: Netty SCTP 传输层实现
+        title: Netty SCTP 传输层实现
+        scope:
+            - transport-sctp/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    platform_transports/udt_transport:
+        dir_name: UDT NIO 传输通道实现
+        title: UDT NIO 传输通道实现
+        scope:
+            - transport-udt/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to: []
+    platform_transports/unix_common:
+        dir_name: Unix 原生传输公共库 (netty-transport-native-unix-common)
+        title: Unix 原生传输公共库 (netty-transport-native-unix-common)
+        scope:
+            - transport-native-unix-common/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: platform_transports/epoll_transport
+            - path: platform_transports/kqueue_transport
+    protocol_codecs:
+        dir_name: Netty 编解码器集合（codec-）
+        title: Netty 编解码器集合（codec-*）
+        scope:
+            - codec-base/
+            - codec-compression/
+            - codec-http/
+            - codec-http2/
+            - codec-http3/
+            - codec-dns/
+            - codec-memcache/
+            - codec-mqtt/
+            - codec-marshalling/
+            - codec-protobuf/
+            - codec-redis/
+            - codec-smtp/
+            - codec-socks/
+            - codec-stomp/
+            - codec-xml/
+            - codec-haproxy/
+            - codec-classes-quic/
+        source_files: []
+        children:
+            - protocol_codecs/application_protocols
+            - protocol_codecs/base_and_serialization
+            - protocol_codecs/compression
+            - protocol_codecs/http2_http3_quic
+            - protocol_codecs/http_stack
+        depends_on: []
+        related_to: []
+    protocol_codecs/application_protocols:
+        dir_name: 应用层协议编解码器集合
+        title: 应用层协议编解码器集合
+        scope:
+            - codec-dns/
+            - codec-memcache/
+            - codec-mqtt/
+            - codec-redis/
+            - codec-smtp/
+            - codec-socks/
+            - codec-stomp/
+            - codec-xml/
+            - codec-haproxy/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: examples
+            - path: resolvers
+    protocol_codecs/base_and_serialization:
+        dir_name: 编解码基础框架与序列化协议实现
+        title: 编解码基础框架与序列化协议实现
+        scope:
+            - codec-base/
+            - codec-marshalling/
+            - codec-protobuf/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: protocol_codecs/compression
+    protocol_codecs/compression:
+        dir_name: Netty 压缩编解码器集合
+        title: Netty 压缩编解码器集合
+        scope:
+            - codec-compression/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: protocol_codecs/base_and_serialization
+    protocol_codecs/http_stack:
+        dir_name: HTTP_1.1、WebSocket、Multipart、CORS 与 RTSP_SPDY 编解码器
+        title: HTTP/1.1、WebSocket、Multipart、CORS 与 RTSP/SPDY 编解码器
+        scope:
+            - codec-http/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: examples
+            - path: protocol_codecs/http2_http3_quic
+    protocol_codecs/http2_http3_quic:
+        dir_name: HTTP_2、HTTP_3 与 QUIC 协议编解码器
+        title: HTTP/2、HTTP/3 与 QUIC 协议编解码器
+        scope:
+            - codec-http2/
+            - codec-http3/
+            - codec-classes-quic/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: native_quic_stack
+            - path: protocol_codecs/http_stack
+            - path: test_suites
+    resolvers:
+        dir_name: 名称与地址解析器（Resolver & DNS）
+        title: 名称与地址解析器（Resolver & DNS）
+        scope:
+            - resolver/
+            - resolver-dns/
+            - resolver-dns-classes-macos/
+            - resolver-dns-native-macos/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: protocol_codecs/application_protocols
+    test_suites:
+        dir_name: Netty 测试套件与多环境集成验证
+        title: Netty 测试套件与多环境集成验证
+        scope:
+            - testsuite/
+            - testsuite-common/
+            - testsuite-autobahn/
+            - testsuite-http2/
+            - testsuite-jpms/
+            - testsuite-karaf/
+            - testsuite-native/
+            - testsuite-native-image/
+            - testsuite-native-image-client/
+            - testsuite-native-image-client-runtime-init/
+            - testsuite-osgi/
+            - testsuite-shading/
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: protocol_codecs/http2_http3_quic

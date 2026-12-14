@@ -1,0 +1,12 @@
+schema_version: 1
+module_path: resolvers
+title: 名称与地址解析器（Resolver & DNS）
+scope:
+    - resolver/
+    - resolver-dns/
+    - resolver-dns-classes-macos/
+    - resolver-dns-native-macos/
+source_files: []
+depends_on: []
+related_to:
+    - path: protocol_codecs/application_protocols
